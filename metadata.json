@@ -1,0 +1,5 @@
+{
+  "name": "Gemini Number Quest",
+  "description": "An interactive number guessing game (1-100) featuring witty AI commentary and hints powered by Google Gemini.",
+  "requestFramePermissions": []
+}
